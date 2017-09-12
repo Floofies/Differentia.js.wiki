@@ -15,7 +15,7 @@
   - [every](./every)
   - [map](./map)
   - [filter](./filter)
-  - [path](./path)
+  - [paths](./paths)
   - [pathfind](./pathfind)
 
 # :page_facing_up: Supported Data Types
