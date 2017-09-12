@@ -1,14 +1,14 @@
 # :closed_book: Documentation
 ## Functions
-- [Main Functions](#main-functions)
-  - [dfs](#dfs)
-  - [bfs](#bfs)
-  - [clone](#clone)
-  - [diffClone](#diffclone)
+- Main Functions
+  - [dfs](/dfs)
+  - [bfs](/bfs)
+  - [clone](/clone)
+  - [diffClone](/diffclone)
   - [diff](#diff)
   - [deepFreeze](#deepfreeze)
   - [deepSeal](#deepseal)
-- [Higher-Order Functions](#higher-order-functions)
+- Higher-Order Functions
   - [forEach](#foreach)
   - [find](#find)
   - [some](#some)
