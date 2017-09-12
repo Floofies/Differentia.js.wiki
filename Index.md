@@ -1,7 +1,7 @@
 # :closed_book: Documentation
 ## Functions
 - Main Functions
-  - [dfs](/dfs)
+  - [dfs](./dfs)
   - [bfs](/bfs)
   - [clone](/clone)
   - [diffClone](/diffclone)
