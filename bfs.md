@@ -1,4 +1,4 @@
-### `bfs`
+# `bfs`
 
 *Generator*
 ```JavaScript
@@ -36,7 +36,7 @@ search|Object/Array|The source of target paths/elements for traversal/enumeratio
 
 Traversal is performed upon this tuple of objects equally, providing they have overlapping/equal paths. If any node exists in `search` that does not exist in any one object of the tuple, then traversal is aborted for that specific object and it is dropped from the tuple; except if the object lacking the node is `subject`, in which case traversal is aborted completely across all objects of the tuple, and nothing is dropped from the tuple.
 
-#### Parameters
+## Parameters
 - **`subject`** Object/Array
 
   The root Object or Array to enumerate & traverse.
@@ -45,7 +45,7 @@ Traversal is performed upon this tuple of objects equally, providing they have o
 
   An Object or Array specifying the properties to traverse and enumerate. All other properties are ignored.
 
-#### Examples
+## Examples
 <details><summary>Example 1: Using `bfs` to traverse and enumerate an Object:</summary>
 
 ```JavaScript
