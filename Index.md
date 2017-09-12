@@ -2,21 +2,21 @@
 ## Functions
 - Main Functions
   - [dfs](./dfs)
-  - [bfs](/bfs)
-  - [clone](/clone)
-  - [diffClone](/diffclone)
-  - [diff](#diff)
-  - [deepFreeze](#deepfreeze)
-  - [deepSeal](#deepseal)
+  - [bfs](./bfs)
+  - [clone](./clone)
+  - [diffClone](./diffclone)
+  - [diff](./diff)
+  - [deepFreeze](./deepfreeze)
+  - [deepSeal](./deepseal)
 - Higher-Order Functions
-  - [forEach](#foreach)
-  - [find](#find)
-  - [some](#some)
-  - [every](#every)
-  - [map](#map)
-  - [filter](#filter)
-  - [path](#path)
-  - [pathfind](#pathfind)
+  - [forEach](./foreach)
+  - [find](./find)
+  - [some](./some)
+  - [every](./every)
+  - [map](./map)
+  - [filter](./filter)
+  - [path](./path)
+  - [pathfind](./pathfind)
 
 # :page_facing_up: Supported Data Types
 DataType|Clone|Diff
