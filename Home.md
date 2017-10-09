@@ -8,6 +8,9 @@
   - [diff](./diff)
   - [deepFreeze](./deepfreeze)
   - [deepSeal](./deepseal)
+  - [paths](./paths)
+  - [pathfind](./pathfind)
+  - [diffpaths](./diffpaths)
 - Higher-Order Functions
   - [forEach](./foreach)
   - [find](./find)
@@ -15,8 +18,6 @@
   - [every](./every)
   - [map](./map)
   - [filter](./filter)
-  - [paths](./paths)
-  - [pathfind](./pathfind)
 
 # :page_facing_up: Supported Data Types
 DataType|Clone|Diff
