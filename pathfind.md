@@ -9,7 +9,7 @@ Traverses and enumerates `subject`, searching for `findValue`. Returns an Array 
 ## Parameters
 - **`subject`** Object/Array
 
-  The Object or Array to seal.
+  The Object or Array to search.
 
 - **`findValue`** Object/Array
 
