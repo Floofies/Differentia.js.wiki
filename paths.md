@@ -9,7 +9,7 @@ Traverses and enumerates `subject`, recording all paths of the tree. Returns an 
 ## Parameters
 - **`subject`** Object/Array
 
-  The Object or Array to seal.
+  The Object or Array to search.
 
 - **`search`** (*Optional*) Object/Array
 
